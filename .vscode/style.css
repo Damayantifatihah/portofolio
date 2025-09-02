@@ -1,0 +1,393 @@
+*, html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color:  #0A3D62;
+    
+}
+
+
+
+/* Styling Navbar */
+nav {
+    background-color: #d4a73d;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {    /*Tulisan portofolio*/
+    color: aliceblue;
+    font-size: 1.5em;
+    
+}
+
+.nav-list {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    margin-right: 15px;
+}
+
+i {
+  color: #fff;
+}
+.nav-list li a {
+    text-decoration: none;
+    font-family: 'Segoe UI', sans-serif;
+    color: #ffffff;
+    font-weight: 600;
+    transition: color 300ms;
+}
+
+.nav-list li a:hover {
+    color: #0A3D62;
+}
+
+i {
+  color: #fff;
+}
+
+/* Tombol Hamburger */
+.menu-toggle {
+    display: none;
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 1.8em;
+    cursor: pointer;
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-list {
+        display: none; /* Sembunyikan menu default */
+        flex-direction: column;
+        background-color: #d4a73d;
+        position: absolute;
+        top: 60px; /* Jarak dari atas */
+        left: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-list.active {
+        display: flex; /* Tampilkan menu saat aktif */
+    }
+}
+
+
+    
+
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 20px;
+}
+
+
+.hero h1 {
+    font-size: 48px;
+    color: #d4a73d;
+    
+}
+
+.hero h2 {
+    font-size: 32px;
+    color: #ffffff;
+    margin-top: 150px;
+}
+
+.hero p {
+    margin: 10px 0 20px;
+    color: #fff;
+    font-size: 20px;
+}   
+
+    
+
+/* Tentang saya */
+.about {
+    display: flex;
+    justify-content: center;
+    padding: 180px;
+}
+
+.about-card {
+    background-color: #d4a73d;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 800px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.ww1);
+}
+
+.about-card img {
+    width: 150px;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+.about-info h3 {
+    font-size: 24px;
+    color: #0A3D62;
+    margin-left: 10px;
+}
+
+.about-info p {
+    color: white;5
+    margin-top: 10px;
+}
+
+.download-button{
+    box-sizing: content-box;
+    box-shadow: #0A3D62;
+    margin-left: 5px;
+    color: #ffffff;
+    
+}
+
+button:hover {
+    background-color: #05a87a;
+}
+
+/* Skills Section */
+.skills {
+    text-align: center;
+    padding: 150px;
+}
+
+.skills h2 { /*My skills*/
+    font-size: 32px;
+    color: #d4a73d;
+}
+
+.skills p {
+    margin-bottom: 20px;
+    color: #fffbfb;
+}
+
+.skill-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.skill-icons img {
+    width: 70px;
+    height: 70px;
+    background-color: #d4a73d;
+    padding: 10px;
+    box-sizing: content-box;
+    border-radius: 50%;
+    transition: transform 0.3s ease-in-out;
+}
+
+.skill-icons img:hover {
+  transform: scale(1.1);
+}
+
+
+
+/* Projects saya */
+.container {      /* tulisan My Project */
+    text-align: center;
+    padding: 180px;
+}
+
+h1 {
+    color: #d4a73d;
+    font-size: 2.5em;
+    padding: 10px;
+}
+
+h2 {         /*jarak tulisan dalam box */
+    padding: 30px;
+}
+
+p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    color: #ffffff;
+    padding: 10px;
+}
+
+.project {
+    background-color: #d4a73d;
+    color: #0A3D62;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    text-align: center;
+    
+}
+
+.project img {
+    max-width: 100%;
+    height: 200px;
+    border-radius: 10px;
+
+}
+
+button {
+    background-color: #0A3D62;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+button:hover {
+    background-color: #05a87a;
+}
+
+
+/* Contact page */
+.contact-container {
+    text-align: center;
+    color: #d4a73d;
+    font-size: 20px;
+    margin-top: 20px;
+  }
+  
+  h1 {
+    margin-bottom: 50px;
+  }
+  
+  /* Main form container */
+  .form-container {
+    display: flex;
+    flex-wrap: wrap; /* Membungkus elemen jika ruang terbatas */
+    justify-content: center; /* Menempatkan form ke tengah */
+    background-color: #d4a73d;
+    padding: 50px;
+    border-radius: 10px;
+    max-height: 400px;
+    max-width: 600px; /* Maksimal lebar */
+    margin: 0 auto; /* Tengah horizontal */
+   
+  }
+  
+  form {
+    margin-right: 100px;
+    max-width: 500px; /* Maksimal lebar form */
+  }
+  
+  form input,
+  form textarea { 
+    width: 100%;
+    padding: 15px;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    border: 2px solid #000000;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  form button {
+    display: block;
+    width: auto;
+    padding: 10px 20px;
+    margin-left: 200px;/* Tengah tombol */
+    background-color: #0A3D62;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  form button:hover {
+    background-color: #0af3cc;
+    color: #0A3D62;
+  }
+  
+  
+  
+  
+  /* Media Queries untuk Responsivitas */
+  @media (max-width: 768px) {
+    .form-container {
+      flex-direction: column; /* Form dan ikon berurutan secara vertikal */
+      padding: 20px;
+    }
+  
+    form input,
+    form textarea {
+      font-size: 14px;
+      padding: 12px;
+    }
+  
+    form button {
+      font-size: 14px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    h1 {
+      font-size: 24px; /* Ukuran heading lebih kecil */
+    }
+  
+    form input,
+    form textarea {
+      font-size: 12px;
+      padding: 10px;
+    }
+  
+    form button {
+      font-size: 12px;
+      padding: 8px 16px;
+    }
+  
+  
+  }
+  
+
+  /* Footer Page */
+  footer {
+    background-color: #d4a73d;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 100px;
+  }
+  
+  footer p {
+    margin: 5px 0;
+    font-size: 1rem;
+  }
+  
+  .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 10px 0;
+  }
+  
+  .social-icons a {
+    color: #fff;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: transform;
+}
+
+.social-icons a:hover {
+    color: #0A3D62;
+    transition: all;
+    transition-duration: 300ms;
+
+}

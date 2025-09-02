@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+     content="width=device-width, initial-scale=1.0">
+    <title>Damay Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/
+    boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+<header>
+    <nav class="navi">
+        <h2 class="logo">Portofolio</h2>
+        <!-- Tombol Hamburger -->
+        <button class="menu-toggle" id="menu-toggle">
+            &#9776;
+        </button>
+        <!--Daftar Navigasi-->
+        <ul class="nav-list" id="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skill">Skill</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#Contact">Contact</a></li>
+            <li>
+                <a href="https://instagram.com/fdamay_" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/Damayantifatihah" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/in/nur-fatihah-damayanti-4a7108339" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+        
+
+
+    <!-- Hero Section -->
+    <section class="hero" >
+        <h2>Damay</h2>
+        
+        <h1>Portofolio Website</h1>
+        <p class="namajalan"></p>
+        
+    </section>
+
+    <!-- Tentang saya -->
+    <section class="about" id="home">
+        <div class="about-card">
+            <img src="Damay.jpg" alt="Profile Picture" width="100px">
+            <div class="about-info">
+                <h3>I'm <span>Damay</span></h3>
+                <p>
+                    I am a UI/UX designer student at Taruna Bhakti Vocational High School. With a focus on creating user-friendly and visually appealing designs, I strive to realize ideas through innovative and functional interfaces. This also involves combining creativity with technical skills to produce designs that meet client needs and enhance user experience.
+                </p>
+                <div class="download-button">
+                <a download href="CV DAMAYANTI.pdf">
+                    <button class="download-button">
+                        Download CV 
+                    </button>
+                </a>
+            </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skill" data-aos="zoom-in-down">
+        <h2>My Skill</h2>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+        <div class="skill-icons" data-aos="fade-right">
+            <img src="figma.jpg" alt="figma">
+            <img src="java script.jpg" alt="java script">
+            <img src="html.jpg"   alt="html">
+            <img src="css.jpg" alt="css">
+        </div>
+    </section>
+
+    <!-- Projects Saya -->
+    <div class="container" id="project" data-aos="zoom-in-down">
+        <h1>My Project</h1>
+        <p>Learn quickly to bring ability to the growing and prospering industry.</p>
+
+        <div class="project" id="project" data-aos="fade-right">
+            <h2>My Project 1</h2>
+            <img src="AnYa.png" alt="Project 1 Image">
+            <p>
+                I created a japanese anime <strong>Anya</strong> usimg the Adobe Ilustrator application.
+            </p>
+            <a href="https://www.instagram.com/p/C_X5krJSdnx/?igsh=MTR3YWh3czA0bHdydA==">
+            <button>
+                See Project
+            </button>
+            </a>
+            
+        </div>
+
+        <div class="project" data-aos="fade-left">
+            <h2>My Project 2</h2>
+            <img src="Sertifikat.png" alt="Project 2 Image">
+            <p>
+                My certificate was when I learned basic HTML and CSS web programming.
+            </p>
+            <a href="https://www.instagram.com/p/DC3-addykwT/?igsh=b3Y3YmxtNGd4amky">
+            <button>
+                See Project
+            </button>
+            </a>
+        </div>
+
+        <div class="project" data-aos="fade-right">
+            <h2>My Project 3</h2>
+            <img src="GuGeL.png" alt="Project 3 Image">
+            <p>
+                I learned to make an application logo using Adobe Illustrator
+            </p>
+            <a href="https://www.instagram.com/p/DAkPYnXSYP5/?igsh=MW45aGU1YXR0djhzcQ==">
+            <button class="See Project">
+                See Project
+            </button>
+            </a>
+        </div>
+
+        <div class="project"  data-aos="fade-left">
+            <h2>My Project 4</h2>
+            <img src="Apk.png" alt="Project 4 Image" id="project-4">
+            <p>
+                I created a UI/UX design for a book sales application using Figma with a focus on a good and user-friendly appearance.
+            </p>
+            <a href="https://www.figma.com/design/BNbOO0Mm4zQ8IIE3tQ9CLD/Untitled?node-id=0-1&t=6btBokZ55ctAUj6G-1">
+            <button class="See Project">
+                See Project
+            </button>
+            </a>
+        </div>
+    </div>
+
+    <!-- Contact page-->
+    <div class="contact-container" id="Contact">
+        <h1>Contact</h1>
+        <div class="form-container">
+          <form action="https://formspree.io/f/mpwzydyv" method="POST" class="form-actionnn">
+            <input type="text" placeholder="Name" name="name" required="Your name">
+            <input type="email" placeholder="Email" name="email" required="Your email">
+            <textarea placeholder="Your message" name="message" required="Your message"></textarea>
+            <button type="submit">Send</button>
+          </form>
+          <form action=""></form>
+
+          </div>
+        </div>
+
+
+    <!-- Footer Page-->
+    <footer>
+        <p>Let's Connect To My Social Media</p>
+        <div class="social-icons">
+            <a href="https://github.com/Damayantifatihah" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+          <a href="https://instagram.com/fdamay_" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/nur-fatihah-damayanti-4a7108339?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" aria-label="linkedin">
+            <i class="fab fa-linkedin"></i></a>
+        </div>
+        
+        <p class="credits">©2024 Made By Damay</p>
+    </footer>
+     
+           
+        <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed ('.namajalan',{
+            strings : ['Ui/UX Designer'],
+            typeSpeed : 100,
+            backSpeed : 100,
+            loop : true,
+        });
+
+
+
+        function scrollToContent(section) {
+            document.getElementById(section).scrollIntoView ({behavior: "smooth"})
+        }
+    
+    
+    
+        // Toggle Menu pada Layar Kecil
+        const menuToggle = document.getElementById('menu-toggle');
+        const navList = document.getElementById('nav-list');
+    
+        menuToggle.addEventListener('click', () => {
+            navList.classList.toggle('active'); // Menambahkan atau menghapus class "active"
+        });
+
+        // contact
+    document.addEventListener("DOMContentLoaded", function () { // Tunggu sampai DOM selesai dimuat
+    const form = document.querySelector(".form-actionnn"); // Ambil elemen formulir berdasarkan kelasnya
+
+    form.addEventListener("submit", function (event) { // Tambahkan event listener untuk submit
+        event.preventDefault(); // Mencegah halaman refresh otomatis bawaan saat formulir dikirim
+        const formAction = form.action; // Ambil URL tujuan pengiriman formulir (dari atribut action)
+        const formData = new FormData(form); // Ambil semua data dari input formulir
+
+        // Kirim formulir ke server menggunakan Fetch API
+        fetch(formAction, {
+            method: "POST", // Metode pengiriman formulir (POST)
+            body: formData, // Data formulir yang dikirim
+            headers: {
+                Accept: "application/json", // Memberitahu server untuk mengembalikan respons JSON
+            },
+        })
+            .then((response) => {
+                if (response.ok) { // Jika respons dari server berhasil
+                    alert("Pesan berhasil dikirim!"); // Tampilkan notifikasi berhasil
+                    location.reload(); // Refresh halaman setelah pesan terkirim
+                } else {
+                    alert("Gagal mengirim pesan. Coba lagi nanti."); // Tampilkan pesan jika gagal
+                }
+            })
+            .catch((error) => {
+                console.error("Kesalahan:", error); // Log kesalahan ke konsol untuk debugging
+                alert("Terjadi kesalahan. Coba lagi nanti."); // Tampilkan pesan kesalahan kepada pengguna
+            });
+    });
+});
+
+    </script>
+
+      <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+      <script>
+        AOS.init();
+      </script></script>
+
+    <script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault(); // Mencegah default action
+        const targetId = this.getAttribute('href').substring(1); // Ambil ID target
+        document.getElementById(targetId).scrollIntoView({
+            behavior: 'smooth', // Efek smooth
+            block: 'start' // Scroll ke bagian atas elemen
+        });
+    });
+});
+</script>
+
+</body>
+</html>
